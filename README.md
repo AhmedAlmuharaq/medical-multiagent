@@ -151,7 +151,6 @@ User Query / Patient Data
 | | Name | Role | Links |
 |--|------|------|-------|
 | 👤 | **Ahmed Almuharaq** | M1 IoT Student | [GitHub](https://github.com/AhmedAlmuharaq) · [LinkedIn](https://www.linkedin.com/in/almuharaqa/) |
-| 👤 | **Malick Diop** | M1 IoT Student | Université Marie et Louis Pasteur |
 
 **M1 Internet of Things — Université Marie et Louis Pasteur, Montbéliard**
 **Academic Year: 2025–2026**
